@@ -1,0 +1,113 @@
+====================================
+Overall HIDE Test Results (STRICT)
+Model: stripformer
+Result Root: .\output\HIDE\stripformer\test
+GT Root: .\datasets\HIDE_dataset\GT
+Crop Border: 0
+Average PSNR: 31.03 dB
+Average SSIM: 0.9395
+Total Valid Frames: 2025
+------------------------------------
+Missing Output Frames: 0
+Size Mismatch Frames: 0
+Too-small/Empty-after-crop Frames: 0
+Read Fail Frames: 0
+====================================
+
+
+====================================
+Overall HIDE Test Results (STRICT)
+Model: stripformer2
+Result Root: .\output\HIDE\stripformer2\test
+GT Root: .\datasets\HIDE_dataset\GT
+Crop Border: 0
+Average PSNR: 30.85 dB
+Average SSIM: 0.9383
+Total Valid Frames: 2025
+------------------------------------
+Missing Output Frames: 0
+Size Mismatch Frames: 0
+Too-small/Empty-after-crop Frames: 0
+Read Fail Frames: 0
+====================================
+
+
+Model: restormer
+Result Root: .\output\HIDE\restormer\test
+GT Root: .\datasets\HIDE_dataset\GT
+Crop Border: 0
+Average PSNR: 31.17 dB
+Average SSIM: 0.9417
+Total Valid Frames: 2025
+------------------------------------
+Missing Output Frames: 0
+Size Mismatch Frames: 0
+Too-small/Empty-after-crop Frames: 0
+Read Fail Frames: 0
+====================================
+
+
+
+====================================
+Overall HIDE Test Results (STRICT)
+Model: nafnet
+Result Root: .\output\HIDE\nafnet\test
+GT Root: .\datasets\HIDE_dataset\GT
+Crop Border: 0
+Average PSNR: 31.17 dB
+Average SSIM: 0.9429
+Total Valid Frames: 2025
+------------------------------------
+Missing Output Frames: 0
+Size Mismatch Frames: 0
+Too-small/Empty-after-crop Frames: 0
+Read Fail Frames: 0
+====================================
+
+
+Model: loformer
+Result Root: .\output\HIDE\loformer\test
+GT Root: .\datasets\HIDE_dataset\GT
+Crop Border: 0
+Average PSNR: 31.44 dB
+Average SSIM: 0.9446
+Total Valid Frames: 2025
+------------------------------------
+Missing Output Frames: 0
+Size Mismatch Frames: 0
+Too-small/Empty-after-crop Frames: 0
+Read Fail Frames: 0
+====================================
+
+
+Overall HIDE Test Results (STRICT)
+Model: fftformer
+Result Root: .\output\HIDE\fftformer\test
+GT Root: .\datasets\HIDE_dataset\GT
+Crop Border: 0
+Average PSNR: 31.59 dB
+Average SSIM: 0.9451
+Total Valid Frames: 2025
+------------------------------------
+Missing Output Frames: 0
+Size Mismatch Frames: 0
+Too-small/Empty-after-crop Frames: 0
+Read Fail Frames: 0
+====================================
+
+
+====================================
+Overall HIDE Test Results (STRICT)
+Model: evssm
+Result Root: .\output\HIDE\evssm\test
+GT Root: .\datasets\HIDE_dataset\GT
+Crop Border: 0
+Average PSNR: 31.84 dB
+Average SSIM: 0.9481
+Total Valid Frames: 2025
+------------------------------------
+Missing Output Frames: 0
+Size Mismatch Frames: 0
+Too-small/Empty-after-crop Frames: 0
+Read Fail Frames: 0
+====================================

@@ -1,0 +1,23 @@
+{
+  "title": "SFI-Net: Frequency-Gated Spectral Strip Interaction Network for Efficient High-Resolution Dynamic Scene Deblurring",
+  "description": "Source code, configuration files, evaluation and benchmarking scripts, editable result tables, strict evaluation summaries, and the author-released GoPro checkpoint for SFI-Net. Public datasets and third-party baseline checkpoints are not redistributed.",
+  "creators": [
+    {
+      "name": "Jiang, Xuanang",
+      "affiliation": "School of Information & Electronic Engineering, Zhejiang Gongshang University"
+    },
+    {
+      "name": "Gao, Ming",
+      "affiliation": "School of Information & Electronic Engineering, Zhejiang Gongshang University"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "upload_type": "software",
+  "keywords": [
+    "dynamic scene deblurring",
+    "image restoration",
+    "spectral interaction",
+    "high-resolution inference"
+  ]
+}

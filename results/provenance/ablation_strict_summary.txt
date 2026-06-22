@@ -1,0 +1,145 @@
+====================================
+Overall GoPro Test Results (STRICT)
+Result Root: .\results\Stripformer2
+GT Root: .\datasets\GOPRO_Large\test
+Crop Border: 16
+Average PSNR: 33.21 dB
+Average SSIM: 0.9628
+Total Valid Frames: 1111
+------------------------------------
+Missing Output Frames: 0
+Size Mismatch Frames: 0
+Too-small/Empty-after-crop Frames: 0
+Read Fail Frames: 0
+====================================
+
+Per-sequence Results:
+GOPR0384_11_00 | PSNR: 35.17 | SSIM: 0.9705 | Frames: 100
+GOPR0384_11_05 | PSNR: 33.48 | SSIM: 0.9691 | Frames: 100
+GOPR0385_11_01 | PSNR: 34.27 | SSIM: 0.9645 | Frames: 100
+GOPR0396_11_00 | PSNR: 33.43 | SSIM: 0.9813 | Frames: 100
+GOPR0410_11_00 | PSNR: 32.75 | SSIM: 0.9461 | Frames: 134
+GOPR0854_11_00 | PSNR: 31.94 | SSIM: 0.9467 | Frames: 100
+GOPR0862_11_00 | PSNR: 31.25 | SSIM: 0.9501 | Frames: 77
+GOPR0868_11_00 | PSNR: 31.86 | SSIM: 0.9698 | Frames: 100
+GOPR0869_11_00 | PSNR: 32.54 | SSIM: 0.9614 | Frames: 100
+GOPR0871_11_00 | PSNR: 31.96 | SSIM: 0.9539 | Frames: 100
+GOPR0881_11_01 | PSNR: 36.40 | SSIM: 0.9798 | Frames: 100
+
+
+====================================
+Overall GoPro Test Results (STRICT)
+Result Root: .\results\Stripformer2_NoFFT
+GT Root: .\datasets\GOPRO_Large\test
+Crop Border: 16
+Average PSNR: 32.29 dB
+Average SSIM: 0.9559
+Total Valid Frames: 1111
+------------------------------------
+Missing Output Frames: 0
+Size Mismatch Frames: 0
+Too-small/Empty-after-crop Frames: 0
+Read Fail Frames: 0
+====================================
+
+Per-sequence Results:
+GOPR0384_11_00 | PSNR: 34.50 | SSIM: 0.9669 | Frames: 100
+GOPR0384_11_05 | PSNR: 33.10 | SSIM: 0.9664 | Frames: 100
+GOPR0385_11_01 | PSNR: 33.61 | SSIM: 0.9612 | Frames: 100
+GOPR0396_11_00 | PSNR: 32.76 | SSIM: 0.9791 | Frames: 100
+GOPR0410_11_00 | PSNR: 32.06 | SSIM: 0.9385 | Frames: 134
+GOPR0854_11_00 | PSNR: 30.58 | SSIM: 0.9320 | Frames: 100
+GOPR0862_11_00 | PSNR: 29.73 | SSIM: 0.9344 | Frames: 77
+GOPR0868_11_00 | PSNR: 30.76 | SSIM: 0.9633 | Frames: 100
+GOPR0869_11_00 | PSNR: 31.56 | SSIM: 0.9528 | Frames: 100
+GOPR0871_11_00 | PSNR: 30.94 | SSIM: 0.9457 | Frames: 100
+GOPR0881_11_01 | PSNR: 35.06 | SSIM: 0.9750 | Frames: 100
+
+
+====================================
+Overall GoPro Test Results (STRICT)
+Result Root: .\results\Stripformer2_NoGate
+GT Root: .\datasets\GOPRO_Large\test
+Crop Border: 16
+Average PSNR: 31.63 dB
+Average SSIM: 0.9509
+Total Valid Frames: 1111
+------------------------------------
+Missing Output Frames: 0
+Size Mismatch Frames: 0
+Too-small/Empty-after-crop Frames: 0
+Read Fail Frames: 0
+====================================
+
+Per-sequence Results:
+GOPR0384_11_00 | PSNR: 33.55 | SSIM: 0.9585 | Frames: 100
+GOPR0384_11_05 | PSNR: 32.28 | SSIM: 0.9611 | Frames: 100
+GOPR0385_11_01 | PSNR: 32.61 | SSIM: 0.9559 | Frames: 100
+GOPR0396_11_00 | PSNR: 32.91 | SSIM: 0.9792 | Frames: 100
+GOPR0410_11_00 | PSNR: 31.01 | SSIM: 0.9291 | Frames: 134
+GOPR0854_11_00 | PSNR: 30.01 | SSIM: 0.9267 | Frames: 100
+GOPR0862_11_00 | PSNR: 29.08 | SSIM: 0.9266 | Frames: 77
+GOPR0868_11_00 | PSNR: 30.26 | SSIM: 0.9605 | Frames: 100
+GOPR0869_11_00 | PSNR: 31.11 | SSIM: 0.9503 | Frames: 100
+GOPR0871_11_00 | PSNR: 30.35 | SSIM: 0.9411 | Frames: 100
+GOPR0881_11_01 | PSNR: 34.40 | SSIM: 0.9727 | Frames: 100
+
+
+
+====================================
+Overall GoPro Test Results (STRICT)
+Result Root: .\results\Stripformer2_Honly
+GT Root: .\datasets\GOPRO_Large\test
+Crop Border: 16
+Average PSNR: 32.27 dB
+Average SSIM: 0.9562
+Total Valid Frames: 1111
+------------------------------------
+Missing Output Frames: 0
+Size Mismatch Frames: 0
+Too-small/Empty-after-crop Frames: 0
+Read Fail Frames: 0
+====================================
+
+Per-sequence Results:
+GOPR0384_11_00 | PSNR: 34.40 | SSIM: 0.9662 | Frames: 100
+GOPR0384_11_05 | PSNR: 32.98 | SSIM: 0.9661 | Frames: 100
+GOPR0385_11_01 | PSNR: 33.31 | SSIM: 0.9599 | Frames: 100
+GOPR0396_11_00 | PSNR: 32.63 | SSIM: 0.9782 | Frames: 100
+GOPR0410_11_00 | PSNR: 31.57 | SSIM: 0.9338 | Frames: 134
+GOPR0854_11_00 | PSNR: 30.89 | SSIM: 0.9360 | Frames: 100
+GOPR0862_11_00 | PSNR: 30.23 | SSIM: 0.9400 | Frames: 77
+GOPR0868_11_00 | PSNR: 31.06 | SSIM: 0.9652 | Frames: 100
+GOPR0869_11_00 | PSNR: 31.52 | SSIM: 0.9531 | Frames: 100
+GOPR0871_11_00 | PSNR: 31.15 | SSIM: 0.9478 | Frames: 100
+GOPR0881_11_01 | PSNR: 35.03 | SSIM: 0.9759 | Frames: 100
+
+
+====================================
+Overall GoPro Test Results (STRICT)
+Result Root: .\results\Stripformer2_Vonly
+GT Root: .\datasets\GOPRO_Large\test
+Crop Border: 16
+Average PSNR: 32.34 dB
+Average SSIM: 0.9567
+Total Valid Frames: 1111
+------------------------------------
+Missing Output Frames: 0
+Size Mismatch Frames: 0
+Too-small/Empty-after-crop Frames: 0
+Read Fail Frames: 0
+====================================
+
+Per-sequence Results:
+GOPR0384_11_00 | PSNR: 34.43 | SSIM: 0.9664 | Frames: 100
+GOPR0384_11_05 | PSNR: 33.00 | SSIM: 0.9660 | Frames: 100
+GOPR0385_11_01 | PSNR: 33.46 | SSIM: 0.9606 | Frames: 100
+GOPR0396_11_00 | PSNR: 32.70 | SSIM: 0.9785 | Frames: 100
+GOPR0410_11_00 | PSNR: 31.74 | SSIM: 0.9352 | Frames: 134
+GOPR0854_11_00 | PSNR: 30.97 | SSIM: 0.9379 | Frames: 100
+GOPR0862_11_00 | PSNR: 30.31 | SSIM: 0.9411 | Frames: 77
+GOPR0868_11_00 | PSNR: 31.02 | SSIM: 0.9649 | Frames: 100
+GOPR0869_11_00 | PSNR: 31.72 | SSIM: 0.9551 | Frames: 100
+GOPR0871_11_00 | PSNR: 30.99 | SSIM: 0.9460 | Frames: 100
+GOPR0881_11_01 | PSNR: 35.12 | SSIM: 0.9758 | Frames: 100
+

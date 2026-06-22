@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+*.log
+*.aux
+*.out
+*.toc
+*.synctex.gz
+datasets/
+data/
+runs/
+wandb/
+outputs/
+checkpoints/*.pth
+checkpoints/*.pt
+checkpoints/*.ckpt
+checkpoints/**/*.pth
+checkpoints/**/*.pt
+checkpoints/**/*.ckpt
+
+# Versioned author checkpoint included in the public v1.0.0 release.
+!checkpoints/sfi_net_gopro_v1.0.0.pth

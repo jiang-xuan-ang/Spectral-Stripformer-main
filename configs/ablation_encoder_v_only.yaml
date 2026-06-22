@@ -1,0 +1,36 @@
+model:
+  name: SpectralStripformer
+  enable_fft: true
+  use_gate: true
+  stripe_mode: v
+  proj_ks: 1
+
+train:
+  stage1_crop_size: 256
+  stage1_epochs: 3000
+  stage1_batch_size: 8
+  stage2_crop_size: 512
+  stage2_epochs: 1000
+  stage2_batch_size: 2
+  effective_batch_size: 8
+  optimizer: Adam
+  lr: 1.0e-4
+  lr_min: 1.0e-7
+
+loss:
+  edge_weight: 0.05
+  contrastive_weight: 0.0005
+
+eval:
+  gopro_crop_border: 16
+  hide_crop_border: 0
+  realblur_crop_border: 0
+  realblur_alignment: ECC
+
+benchmark:
+  gpu: NVIDIA RTX 4090
+  precision: FP16
+  fft_precision: FP32
+  warmup: 30
+  repeat: 100
+

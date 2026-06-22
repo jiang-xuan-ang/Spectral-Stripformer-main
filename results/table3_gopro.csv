@@ -1,0 +1,8 @@
+method,psnr,ssim
+EVSSM,34.38,0.9706
+FFTformer,34.34,0.9700
+LoFormer,33.46,0.9642
+NAFNet,33.20,0.9638
+Restormer,33.04,0.9619
+Stripformer,33.26,0.9635
+SFI-Net,33.21,0.9628

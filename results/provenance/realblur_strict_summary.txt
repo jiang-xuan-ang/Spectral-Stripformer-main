@@ -1,0 +1,21 @@
+### Dataset: RealBlur_J
+| Model        | PSNR    | SSIM    |
+| :---         | :---    | :---    |
+| EVSSM        | 27.7691 | 0.8526  |
+| FFTformer    | 27.7526 | 0.8536  |
+| LoFormer     | 28.5296 | 0.8629  |
+| NAFNet       | 28.3555 | 0.8572  |
+| Restormer    | 28.9589 | 0.8788  |
+| Stripformer  | 28.8089 | 0.8758  |
+| Stripformer2 | 28.8448 | 0.8785  |
+
+### Dataset: RealBlur_R
+| Model        | PSNR    | SSIM    |
+| :---         | :---    | :---    |
+| EVSSM        | 34.7086 | 0.8995  |
+| FFTformer    | 35.9044 | 0.9535  |
+| LoFormer     | 36.1797 | 0.9558  |
+| NAFNet       | 36.1748 | 0.9557  |
+| Restormer    | 36.2104 | 0.9575  |
+| Stripformer  | 36.1079 | 0.9546  |
+| Stripformer2 | 35.7948 | 0.9525  |
