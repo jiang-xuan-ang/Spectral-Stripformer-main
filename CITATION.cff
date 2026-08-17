@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software or checkpoint, please cite it using the metadata below."
 type: software
-title: "SFI-Net: Frequency-Gated Spectral Strip Interaction Network for Efficient High-Resolution Dynamic Scene Deblurring"
+title: "Frequency-Gated Strip Fourier Interaction for Efficient High-Resolution Dynamic Scene Deblurring"
 version: 1.0.0
 date-released: 2026-06-22
 authors:
@@ -10,9 +10,11 @@ authors:
   - family-names: Gao
     given-names: Ming
 license: MIT
-repository-code: "https://github.com/jiang-xuan-ang/Spectral-Stripformer"
+repository-code: "https://github.com/jiang-xuan-ang/SFI-Net"
 keywords:
   - dynamic scene deblurring
   - image restoration
-  - spectral interaction
-  - high-resolution inference
+  - Fourier transform
+  - directional filtering
+  - frequency-domain learning
+  - efficient inference

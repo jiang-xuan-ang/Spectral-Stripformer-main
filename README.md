@@ -1,13 +1,13 @@
-# SFI-Net: Frequency-Gated Spectral Strip Interaction Network
+# SFI-Net: Frequency-Gated Strip Fourier Interaction
 
-This repository accompanies the manuscript *Frequency-Gated Spectral Strip Interaction Network for Efficient High-Resolution Dynamic Scene Deblurring*. SFI-Net is an encoder-decoder deblurring network built around Spectral Strip Interaction (SFI), a directional spectral token-mixing operator.
+This repository accompanies the manuscript *Frequency-Gated Strip Fourier Interaction for Efficient High-Resolution Dynamic Scene Deblurring*. SFI-Net is an encoder-decoder deblurring network built around Strip Fourier Interaction (SFI), a directional frequency-domain interaction operator.
 
 SFI converts features into horizontal and vertical strip sequences, applies one-dimensional rFFT/irFFT along strip length, reweights spectral coefficients with an amplitude-guided gate, and recalibrates reconstructed strip responses before bidirectional fusion. The method is evaluated as a high-resolution quality-efficiency trade-off, not as a universal state-of-the-art claim.
 
 ## Release contents
 
 - `checkpoints/sfi_net_gopro_v1.0.0.pth`: author-released GoPro checkpoint used for the reported SFI-Net results.
-- `configs/`: full-model and controlled-ablation configurations.
+- `configs/`: full-model and bottleneck-only controlled-ablation configurations.
 - `evaluation/` and `scripts/`: evaluation and benchmark entry points.
 - `results/`: editable CSV source tables for manuscript Tables 3--6 and their provenance notes.
 - `results/provenance/`: strict evaluation summaries that map the reported values to the author-run protocol.
@@ -52,6 +52,10 @@ The public training wrappers expose the architecture-level two-stage GoPro workf
 Code, documentation, result tables, and the author-released checkpoint are distributed under the [MIT License](LICENSE). Use [CITATION.cff](CITATION.cff) to cite this version.
 
 The repository includes `.zenodo.json` for GitHub--Zenodo archiving. After the `v1.0.0` GitHub Release is created through an enabled Zenodo integration, add the issued DOI to the repository and manuscript. See [RELEASE.md](RELEASE.md).
+
+## Naming and backward compatibility
+
+The manuscript terminology is **SFI-Net** for the complete network, **SFI** for Strip Fourier Interaction, and **SFAB** for Strip Fourier-Aware Block. Legacy implementation identifiers such as `models/spectral_stripformer.py`, `SpectralStripformer`, `SpectralStripInteraction`, `Stripformer2`, and the `spectral-stripformer` environment name are retained only to preserve checkpoint, import-path, and command compatibility. They do not denote the current method terminology.
 
 ## Limitations
 

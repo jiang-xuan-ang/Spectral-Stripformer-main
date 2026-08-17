@@ -1,8 +1,9 @@
+# Bottleneck-only ablation. The legacy model identifier is retained for checkpoint and script compatibility.
 model:
   name: SpectralStripformer
   enable_fft: true
   use_gate: true
-  stripe_mode: v
+  stripe_mode: h
   proj_ks: 1
 
 train:
@@ -33,4 +34,3 @@ benchmark:
   fft_precision: FP32
   warmup: 30
   repeat: 100
-

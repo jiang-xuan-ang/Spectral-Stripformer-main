@@ -2,12 +2,14 @@
 
 ## Model details
 
-SFI-Net is an encoder-decoder network for single-image dynamic scene deblurring. Its directional Spectral Strip Interaction operator applies one-dimensional spectral modulation along horizontal and vertical feature strips.
+SFI-Net is an encoder-decoder network for single-image dynamic scene deblurring. Its Strip Fourier Interaction (SFI) operator applies one-dimensional spectral modulation along horizontal and vertical feature strips. SFI is embedded in the Strip Fourier-Aware Block (SFAB).
 
 - Released artifact: `checkpoints/sfi_net_gopro_v1.0.0.pth`
 - Architecture configuration: `configs/spectral_stripformer.yaml`
 - Parameter count: 18.97863 M
 - Training source: GoPro blurred/sharp image pairs
+
+The legacy architecture identifier `SpectralStripformer` and related source/configuration filenames are retained for checkpoint and import compatibility; the method terminology used in the manuscript and documentation is SFI-Net/SFI/SFAB.
 
 ## Intended use
 

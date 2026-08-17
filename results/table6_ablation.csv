@@ -1,6 +1,6 @@
 variant,fft,strip_response_gate,direction,psnr,ssim,delta_psnr,delta_ssim
 SFI-Net (Full),true,true,HV,33.21,0.9628,,
-Encoder NoFFT,false,true,HV,32.29,0.9559,-0.92,-0.0069
-Encoder NoGate,true,false,HV,31.63,0.9509,-1.58,-0.0119
-Encoder H-only,true,true,H,32.27,0.9562,-0.94,-0.0066
-Encoder V-only,true,true,V,32.34,0.9567,-0.87,-0.0061
+Bottleneck NoFFT,false,true,HV,32.29,0.9559,-0.92,-0.0069
+Bottleneck NoGate,true,false,HV,31.63,0.9509,-1.58,-0.0119
+Bottleneck H-only,true,true,H,32.27,0.9562,-0.94,-0.0066
+Bottleneck V-only,true,true,V,32.34,0.9567,-0.87,-0.0061
